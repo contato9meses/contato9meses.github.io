@@ -8,37 +8,58 @@
 </head>
 <body>
 <h1>Política de privacidade do 9 Meses – Minha Gravidez</h1>
-<p class="aviso"><strong>Versão preliminar</strong> para o app 5.2.0, revisada em 07/12/2026, sujeita a revisão jurídica. Desenvolvedor: GGM Studio · <a href="mailto:contato9meses@gmail.com">contato9meses@gmail.com</a></p>
+<p class="aviso"><strong>Versão preliminar</strong> para o app 5.2.2 (build 20), revisada em 08/12/2026 com base na auditoria técnica do app. Ainda depende de revisão jurídica. Desenvolvedor: GGM Studio · <a href="mailto:contato9meses@gmail.com">contato9meses@gmail.com</a></p>
 
 <h2>1. Resumo</h2>
-<p>O 9 Meses funciona offline, sem cadastro, e guarda os dados da sua gestação apenas no seu celular, em um cofre criptografado. Não usamos servidores próprios para seus registros nem fazemos análise de uso.</p>
+<p>O 9 Meses não tem cadastro nem servidores próprios. Os registros da gestação ficam no seu celular e o app não os transmite automaticamente ao desenvolvedor nem aos serviços de assinatura ou publicidade. Você pode exportar ou compartilhar registros e backups por iniciativa própria. A internet é usada para a assinatura Premium (Google Play e RevenueCat) e, no plano gratuito, para exibir um banner de publicidade não personalizada do Google AdMob na aba Descobrir. Esses serviços tratam dados de compras e dados técnicos, descritos abaixo. O desenvolvedor não mantém um serviço próprio de análise de uso nem vende registros gestacionais; os fornecedores podem realizar medição e diagnóstico de seus serviços.</p>
 
 <h2>2. Dados que você registra</h2>
-<p>Perfis da gestante e do bebê, datas da gestação e DPP, agenda, diário, fotos e ultrassons, enxoval, registros de peso, pressão, medicamentos, contrações e movimentos. Informações de saúde e da gestação são dados pessoais sensíveis (LGPD). Elas ficam no aparelho e não são enviadas a nós nem a terceiros.</p>
+<p>Perfis da gestante e do bebê (nomes, idade, sexo do bebê, foto), datas da gestação e DPP, agenda de consultas, diário, fotos, ultrassons e memórias, enxoval e mala, peso, pressão, sono, água, sintomas, humor, medicamentos, contrações e movimentos. Informações de saúde e da gestação são dados pessoais sensíveis pela LGPD. Esses registros são tratados localmente pelo app e não são enviados automaticamente ao desenvolvedor, à RevenueCat, à Google Play nem ao Google AdMob. Se você decidir exportá-los ou compartilhá-los, os destinatários e serviços escolhidos poderão ter acesso ao conteúdo. Não são usadas para escolher anúncios.</p>
 
-<h2>3. Backup e restauração</h2>
-<p>Você pode criar um arquivo de backup <code>.9meses</code>, opcionalmente protegido por senha (AES-256-GCM), e salvá-lo onde escolher. O arquivo contém dados de saúde: guarde-o com cuidado. Quem tiver o arquivo sem senha pode ler os dados. Restaurar substitui os dados do aparelho; o app guarda uma cópia local para desfazer.</p>
+<h2>3. Como os dados ficam no aparelho</h2>
+<table>
+<tr><th>Conteúdo</th><th>Proteção</th></tr>
+<tr><td>Perfis, gestação, agenda, diário, registros de saúde, enxoval e <strong>todas as fotos e ultrassons</strong></td><td>Arquivo único criptografado com AES-GCM; a chave fica no Android Keystore do aparelho. Fica fora do backup automático do Android.</td></tr>
+<tr><td>Preferências (tema, modo escuro, contagem da DPP, leituras favoritas, configuração de lembretes)</td><td>Armazenamento padrão do app, sem criptografia própria. Não contém dados de saúde.</td></tr>
+<tr><td>Cartões e PDFs gerados para compartilhar</td><td>Cópia temporária na área privada do app, apagada em até 1 hora.</td></tr>
+<tr><td>Lembretes</td><td>O Android guarda só horários e identificadores. As notificações usam texto discreto, sem dados de saúde.</td></tr>
+</table>
+<p>A proteção depende também do bloqueio de tela e da segurança do seu aparelho.</p>
 
-<h2>4. Assinaturas (Premium)</h2>
-<p>A compra é feita pela Google Play e verificada pela RevenueCat, que atua como operadora. Ela recebe um identificador pseudônimo gerado pelo aplicativo, os dados e tokens da compra da Google Play e metadados técnicos (como versão do Android e do app, país da loja e endereço IP da conexão). Nunca enviamos nomes, datas da gestação, sexo do bebê, informações médicas, fotos, consultas ou diário. Pagamentos são tratados pela Google Play.</p>
-<table><tr><th>Dado</th><th>Destinatário</th><th>Finalidade</th></tr>
-<tr><td>Identificador pseudônimo de compra</td><td>RevenueCat</td><td>Associar a assinatura à instalação, sem login</td></tr>
-<tr><td>Histórico e tokens de compra</td><td>Google Play, RevenueCat</td><td>Cobrança, validação, renovação, cancelamento, reembolso e restauração</td></tr>
-<tr><td>Metadados técnicos e IP</td><td>RevenueCat</td><td>Operação e segurança do serviço</td></tr></table>
+<h2>4. Backup e restauração</h2>
+<p>Você pode exportar um arquivo <code>.9meses</code> e escolher onde salvá-lo, inclusive em serviços de armazenamento de terceiros (como Google Drive) ou e-mail. Esses serviços seguem as próprias políticas. Com senha, o conteúdo é criptografado (AES-256-GCM, chave derivada por PBKDF2). <strong>Sem senha, qualquer pessoa com o arquivo pode ler os dados, incluindo as fotos.</strong> A senha não pode ser recuperada. Restaurar substitui os dados do aparelho; o app guarda uma cópia criptografada para desfazer. O backup não inclui a assinatura Premium nem dados de compra.</p>
 
-<h2>5. Publicidade</h2>
-<p>Nesta versão, o app não exibe anúncios. Se a publicidade for ativada no futuro, ela aparecerá apenas no rodapé da aba Descobrir, nunca para assinantes Premium, somente após o seu consentimento, sem personalização e sem uso de dados da gestação. Esta política será atualizada antes.</p>
+<h2>5. Assinaturas (Premium)</h2>
+<p>Ao abrir a tela Premium, o app conecta-se à Google Play e à RevenueCat, que processa as assinaturas em nome do desenvolvedor. São tratados: um identificador pseudônimo criado pelo SDK, o histórico e o estado das compras, o pacote do app, idioma, moeda e país da loja, além de dados técnicos da conexão (como endereço IP) recebidos pelos servidores. A coleta automática de identificadores do aparelho e os diagnósticos do SDK estão desativados. Nenhum dado da gestação é enviado. O pagamento é feito pela Google Play, conforme a política dela. A retenção dos dados de compra segue os termos da RevenueCat e as obrigações legais; você pode pedir a exclusão pelo e-mail de contato.</p>
+<p>A demonstração do Premium usa apenas dados fictícios guardados temporariamente na memória e não faz compras.</p>
 
-<h2>6. Permissões</h2>
-<p>Notificações (lembretes que você ativa) e reinício do aparelho (restaurar lembretes). A versão distribuída pela Google Play usa internet apenas para as assinaturas. O app não usa localização, contatos, microfone, câmera ou ID de publicidade.</p>
+<h2>6. Publicidade (plano gratuito)</h2>
+<p>No plano gratuito, o app exibe <strong>um único banner</strong>, no rodapé da aba Descobrir (leituras educativas), fornecido pelo <strong>Google AdMob</strong> (Google LLC). Não há anúncios em tela cheia, de abertura ou premiados, nem anúncios nas telas de saúde, agenda, diário, gestação, fotos ou visualizador 3D. Assinantes Premium e a demonstração do Premium não veem anúncios.</p>
+<ul>
+<li><strong>Consentimento:</strong> quando exigido pela sua região, o Google exibe um aviso de consentimento (User Messaging Platform) antes do primeiro anúncio. Você pode recusar e continuar usando todas as funções gratuitas, e pode mudar a escolha em Configurações → Privacidade → Preferências de anúncios (o botão aparece sempre que o Google exige essa opção para a sua região). No Brasil, o app solicita anúncios não personalizados e não utiliza o ID de publicidade do Android. Isso não elimina o tratamento de outros dados técnicos nem as obrigações de transparência, base legal e consentimento quando aplicável.</li>
+<li><strong>Anúncios não personalizados:</strong> o app pede somente anúncios não personalizados e limita a classificação máxima do conteúdo publicitário a PG (orientação dos pais). O app não declara a permissão do ID de publicidade do Android e não o acessa.</li>
+<li><strong>O que o Google pode receber</strong> ao carregar o banner: endereço IP (do qual pode inferir localização aproximada), informações técnicas do aparelho e do app (modelo, versão do sistema, idioma, pacote do app), interações com o anúncio (exibição e toques), dados de diagnóstico e desempenho e identificadores técnicos como o App Set ID. Esses dados são usados pelo Google para entregar e medir anúncios, prevenir fraudes e cumprir a lei, conforme a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a> e <a href="https://policies.google.com/technologies/partner-sites">como o Google usa dados de apps parceiros</a>. A transmissão é criptografada (TLS).</li>
+<li><strong>Nunca são enviados</strong> ao AdMob: nomes da gestante ou do bebê, sexo do bebê, semana gestacional, data prevista do parto, registros de saúde, fotos, diário, consultas, medicamentos, conteúdo do cofre ou dos backups. Nenhum dado da gestação é usado para escolher anúncios.</li>
+<li>Sem conexão, sem autorização para solicitar anúncios conforme as regras aplicáveis ou sem anúncio disponível, o banner não é exibido. A recusa pode resultar em anúncios limitados quando permitidos pelas regras aplicáveis e pelas escolhas registradas.</li>
+</ul>
 
-<h2>7. Retenção e exclusão</h2>
-<p>Os dados ficam no aparelho até você excluí-los em Configurações → Excluir dados locais, ou desinstalar o app. Para dados de compra mantidos pela RevenueCat, escreva para <a href="mailto:contato9meses@gmail.com">contato9meses@gmail.com</a>.</p>
+<h2>7. Permissões</h2>
+<p>Internet e estado da rede (assinaturas e banner do plano gratuito), faturamento da Google Play, notificações e reinício do aparelho (lembretes). Fotos e arquivos são escolhidos por você no seletor do Android; o app não tem acesso amplo à galeria.</p>
 
-<h2>8. Seus direitos</h2>
-<p>Pela LGPD, você pode pedir confirmação de tratamento, acesso, correção, eliminação e informações sobre compartilhamento. Contato: <a href="mailto:contato9meses@gmail.com">contato9meses@gmail.com</a>.</p>
+<h2>8. Retenção e exclusão</h2>
+<p>Os dados locais ficam até você excluí-los em Configurações → Excluir dados locais, ou até desinstalar o app (o Android apaga os dados do app). Backups exportados e arquivos compartilhados ficam onde você os salvou e devem ser apagados por você. Dados de compra mantidos pela RevenueCat e pela Google Play seguem as políticas delas; peça a exclusão dos dados da RevenueCat pelo e-mail de contato. Dados técnicos de publicidade são retidos pelo Google conforme a política dele; você pode redefinir ou excluir identificadores nas configurações do Android e rever o consentimento no app.</p>
 
-<h2>9. Aviso de saúde</h2>
-<p>O 9 Meses é informativo e de organização pessoal. Não substitui o pré-natal, não faz diagnóstico, não mede batimentos reais e não determina a condição clínica do bebê.</p>
+<h2>9. Seus direitos (LGPD)</h2>
+<p>A definição das bases legais aplicáveis aos tratamentos de dados, incluindo a publicidade e os serviços de assinatura, está sujeita à revisão jurídica antes do lançamento. A publicidade não utiliza os registros sensíveis da gestação para segmentação. Anúncios não personalizados não dispensam, por si só, uma base legal válida. O consentimento deve ser respeitado quando exigido, e eventual uso do legítimo interesse para dados não sensíveis depende de avaliação de finalidade, necessidade e balanceamento. Você pode pedir confirmação de tratamento, acesso, correção, anonimização, portabilidade, eliminação, informação sobre compartilhamento e revogação de consentimento, além de reclamar à ANPD. Como os dados da gestação ficam só no seu aparelho, a maior parte desses direitos é exercida diretamente no app (editar, exportar e excluir). Contato: <a href="mailto:contato9meses@gmail.com">contato9meses@gmail.com</a>.</p>
+
+<h2>10. Público</h2>
+<p>O app é destinado a pessoas com 18 anos ou mais.</p>
+
+<h2>11. Aviso de saúde</h2>
+<p>O 9 Meses não é dispositivo médico, não diagnostica, não trata, não cura e não previne condições de saúde, e não substitui o pré-natal nem a orientação profissional. Os batimentos são um som simulado. Registros e contadores não determinam a condição clínica do bebê. Em emergência, ligue 192 (SAMU).</p>
+
+<h2>12. Alterações</h2>
+<p>Mudanças relevantes serão publicadas nesta página com nova data e informadas no app.</p>
+<p><a href="https://contato9meses.github.io/">Início</a> · <a href="privacidade.html">Privacidade</a> · <a href="termos.html">Termos</a> · <a href="suporte.html">Suporte</a></p>
 </body>
 </html>
